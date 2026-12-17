@@ -1,0 +1,7 @@
+# Project-owned link-check exclusions, merged with the canonical .limen/lychee.toml.
+exclude = [
+  # pkg.go.dev has no page for a module whose repository it cannot fetch:
+  # ssdp's does not exist and virtualization's is private. Removed with the
+  # fix: https://github.com/farcloser/website-go/issues/2
+  '^https://pkg\.go\.dev/go\.farcloser\.world/(ssdp|virtualization)$',
+]
