@@ -7,5 +7,5 @@ exclude = [
   # pkg.go.dev has no page for the corecloser modules until each go.mod names
   # its go.farcloser.world path and a version is fetched. Removed then:
   # https://github.com/farcloser/website-go/issues/4
-  '^https://pkg\.go\.dev/go\.farcloser\.world/(xhttp|xos|telemetry|filesystem|integrity|blake3)$',
+  '^https://pkg\.go\.dev/go\.farcloser\.world/(xhttp|xos|telemetry|filesystem|integrity|blake3|blake3/v2)$',
 ]
