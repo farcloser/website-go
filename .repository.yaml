@@ -1,0 +1,9 @@
+description: "Static vanity-import site for the go.farcloser.world Go module paths: go-import meta tags, with browsers sent on to pkg.go.dev"
+topics:
+  - cloudflare-pages
+  - go
+  - go-modules
+  - golang
+  - static-site
+  - vanity-import
+  - website
