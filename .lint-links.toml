@@ -4,4 +4,8 @@ exclude = [
   # ssdp's does not exist and virtualization's is private. Removed with the
   # fix: https://github.com/farcloser/website-go/issues/2
   '^https://pkg\.go\.dev/go\.farcloser\.world/(ssdp|virtualization)$',
+  # pkg.go.dev has no page for toml until the module's go.mod names this
+  # path and a version is fetched. Removed then:
+  # https://github.com/farcloser/website-go/issues/16
+  '^https://pkg\.go\.dev/go\.farcloser\.world/toml$',
 ]
